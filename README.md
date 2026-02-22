@@ -1,20 +1,20 @@
-# 🎨 Imagina_ai: Transformando Desenhos em Realidade
-> Projeto desenvolvido para dar vida aos desenhos de crianças das ONGs **Save the Children** e **Fundação Barça** através de Inteligência Artificial.
+# 🎨 Imagina_ai: Transforming Drawings into Reality
+> Project developed to bring to life the drawings of children from the NGOs **Save the Children** and **Barça Foundation** through Artificial Intelligence.
 
-## 🌟 O Desafio
-As crianças das comunidades atendidas pelas ONGs expressam seus sonhos através de desenhos. O **Imagina_ai** utiliza modelos de IA para transformar esses traços simples em imagens realistas ou animações, elevando a autoestima e a criatividade desses jovens.
+## 🌟 The Challenge
+Children from communities served by these NGOs express their dreams through drawings. **Imagina_ai** uses AI models to transform these simple sketches into realistic images or animations, boosting the self-esteem and creativity of these young people.
 
-## 🛠️ Tecnologias Utilizadas
-- **IA/ML:** (Ex: Stable Diffusion, ControlNet ou Runway API)
-- **Linguagem:** Python
-- **Interface:** (Ex: Gradio ou Streamlit)
+## 🛠️ Technologies Used
+- **AI/ML:** (e.g., Stable Diffusion, ControlNet, or Runway API)
+- **Language:** Python
+- **Interface:** (e.g., Gradio or Streamlit)
 
-## 📸 Demonstração
-| Desenho Original | Resultado Final (IA) |
+## 📸 Demonstration
+| Original Drawing | Final Result (AI-Generated) |
 |---|---|
-| ![Original](assets/desenho_exemplo.jpg) | ![Gerado](assets/resultado_exemplo.jpg) |
+| ![Original](assets/desenho_exemplo.jpg) | ![Generated](assets/resultado_exemplo.jpg) |
 
-## 🚀 Como Executar
-1. Clone o repo: `git clone https://github.com/enoGuarana/Imagina_ai`
-2. Instale as dependências: `pip install -r requirements.txt`
-3. Execute: `python main.py`
+## 🚀 How to Run
+1. Clone the repository: `git clone https://github.com/enoGuarana/Imagina_ai`
+2. Install dependencies: `pip install -r requirements.txt`
+3. Run the application: `python main.py`
