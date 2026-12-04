@@ -2,6 +2,12 @@
 
 Aplicação operacional local em Streamlit, com registros persistentes em SQLite, validação e métricas calculadas. Projeto independente de voluntariado/prototipagem; os dados de demonstração não são resultados oficiais de uma ONG.
 
+> **At a glance**  
+> Organize creative workshops from intake to return. This local Streamlit prototype stores workshop records and paired artwork in SQLite, calculates return and facilitation metrics, and supports corrections and CSV export.  
+> [Open the dashboard screenshots](docs/screenshots/dashboard-desktop.png) · [View the mobile layout](docs/screenshots/dashboard-mobile.png) · [Run locally](#executar)
+
+**Evidence & limits:** The demo data is fictional. AI image generation is not integrated; returned work is uploaded by a facilitator. No psychological outcomes or NGO deployment are claimed.
+
 ## Problema atendido
 
 Organizar atividades criativas por código anônimo de oficina, acompanhar recebimento/criação/devolução e guardar o desenho e o resultado lado a lado.
